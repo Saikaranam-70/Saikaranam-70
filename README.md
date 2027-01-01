@@ -18,7 +18,7 @@
   <p>
     <img src="https://img.shields.io/badge/🌍_India-1e1e2e?style=for-the-badge" />
     <a href="mailto:saikaranam995@gmail.com"><img src="https://img.shields.io/badge/📧_saikaranam995@gmail.com-1e1e2e?style=for-the-badge" /></a>
-    <a href="https://sai-karanam-portifolio.vercel.app/">
+    <a href="https://saikaranam70.vercel.app/">
   <img src="https://img.shields.io/badge/🌐_Portfolio-1e1e2e?style=for-the-badge" />
 </a>
 
